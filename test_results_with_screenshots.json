@@ -1,0 +1,197 @@
+{
+  "total_tests": 17,
+  "passed": 17,
+  "failed": 0,
+  "errors": 0,
+  "success_rate": 100.0,
+  "test_results": [
+    {
+      "test_case": "Valid admin credentials",
+      "username": "admin",
+      "password": "password123",
+      "expected": "success",
+      "timestamp": "2025-11-23T21:01:33.529058",
+      "status": "passed",
+      "actual_result": "success",
+      "error_message": null,
+      "screenshot": "test_case_1_1763920893.png"
+    },
+    {
+      "test_case": "Valid user credentials",
+      "username": "user",
+      "password": "user123",
+      "expected": "success",
+      "timestamp": "2025-11-23T21:01:33.638627",
+      "status": "passed",
+      "actual_result": "success",
+      "error_message": null,
+      "screenshot": "test_case_2_1763920893.png"
+    },
+    {
+      "test_case": "Valid username, wrong password",
+      "username": "admin",
+      "password": "wrongpass",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:33.714456",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_3_1763920893.png"
+    },
+    {
+      "test_case": "Invalid username, valid password",
+      "username": "wronguser",
+      "password": "password123",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:33.790188",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_4_1763920893.png"
+    },
+    {
+      "test_case": "Both username and password invalid",
+      "username": "wronguser",
+      "password": "wrongpass",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:33.867177",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_5_1763920893.png"
+    },
+    {
+      "test_case": "Empty username",
+      "username": "",
+      "password": "password123",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:33.940674",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_6_1763920893.png"
+    },
+    {
+      "test_case": "Empty password",
+      "username": "admin",
+      "password": "",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.010309",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_7_1763920894.png"
+    },
+    {
+      "test_case": "Both fields empty",
+      "username": "",
+      "password": "",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.089847",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_8_1763920894.png"
+    },
+    {
+      "test_case": "Username too short",
+      "username": "ab",
+      "password": "password123",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.162734",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_9_1763920894.png"
+    },
+    {
+      "test_case": "Password too short",
+      "username": "admin",
+      "password": "12345",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.234436",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_10_1763920894.png"
+    },
+    {
+      "test_case": "Minimum valid lengths but wrong credentials",
+      "username": "abc",
+      "password": "123456",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.333633",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_11_1763920894.png"
+    },
+    {
+      "test_case": "Very long username",
+      "username": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "password": "password123",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.418415",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_12_1763920894.png"
+    },
+    {
+      "test_case": "Very long password",
+      "username": "admin",
+      "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.518744",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_13_1763920894.png"
+    },
+    {
+      "test_case": "Username with special characters",
+      "username": "admin@test.com",
+      "password": "password123",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.599252",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_14_1763920894.png"
+    },
+    {
+      "test_case": "Password with special characters",
+      "username": "admin",
+      "password": "p@ssw0rd!#",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.685048",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_15_1763920894.png"
+    },
+    {
+      "test_case": "Case-sensitive username",
+      "username": "Admin",
+      "password": "password123",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.769907",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_16_1763920894.png"
+    },
+    {
+      "test_case": "Case-sensitive password",
+      "username": "admin",
+      "password": "Password123",
+      "expected": "error",
+      "timestamp": "2025-11-23T21:01:34.842589",
+      "status": "passed",
+      "actual_result": "error",
+      "error_message": null,
+      "screenshot": "test_case_17_1763920894.png"
+    }
+  ],
+  "execution_time": 1.397838830947876
+}

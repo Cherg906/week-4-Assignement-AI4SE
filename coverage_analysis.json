@@ -1,0 +1,28 @@
+{
+  "manual_coverage": {
+    "valid_credentials": 1,
+    "invalid_password": 1,
+    "invalid_credentials": 1,
+    "empty_fields": 0,
+    "boundary_conditions": 0,
+    "special_characters": 0,
+    "case_sensitivity": 0,
+    "edge_cases": 0
+  },
+  "ai_coverage": {
+    "valid_credentials": 2,
+    "invalid_password": 1,
+    "invalid_credentials": 2,
+    "empty_fields": 3,
+    "boundary_conditions": 4,
+    "special_characters": 2,
+    "case_sensitivity": 2,
+    "edge_cases": 2
+  },
+  "manual_total": 3,
+  "ai_total": 18,
+  "improvement_percentage": 500.0,
+  "ai_test_count": 17,
+  "manual_test_count": 3,
+  "coverage_multiplier": 5.666666666666667
+}
